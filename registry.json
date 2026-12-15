@@ -1,0 +1,25 @@
+{
+  "plugins": [
+    {
+      "id": "ytm-bridge",
+      "name": "YouTube Music Bridge",
+      "version": "0.2.0",
+      "runtime": "http",
+      "description": "Descriptor comunitario experimental. Requiere un bridge externo en ejecución. Instalar no inicia sesión, no arranca el bridge y deja la fuente desactivada.",
+      "capabilities": [
+        "home",
+        "search",
+        "stream",
+        "download",
+        "import_playlists",
+        "import_likes"
+      ],
+      "allowedDomains": [],
+      "allowLocalhost": true,
+      "sessionOnly": false,
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.2.0.zip",
+      "sha256": "bff47bbeffcb7baee3f483a66febc6365ac92cc3fb5432dd5848c09286a0f549",
+      "homepage": "https://github.com/dbqp01/ciacco-plugin-catalog"
+    }
+  ]
+}
