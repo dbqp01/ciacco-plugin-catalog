@@ -3,22 +3,26 @@
     {
       "id": "ytm-bridge",
       "name": "YouTube Music Bridge",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "runtime": "http",
-      "description": "Descriptor comunitario experimental. Requiere un bridge externo en ejecución. Instalar no inicia sesión, no arranca el bridge y deja la fuente desactivada.",
+      "description": "Fuente comunitaria de YouTube Music con RustyPipe como dependencia Cargo, audio nativo y respaldo multimedia. Requiere un bridge externo en ejecución; instalar no inicia sesión, no arranca el bridge y deja la fuente desactivada.",
       "capabilities": [
         "home",
+        "health",
         "search",
+        "lyrics",
         "stream",
         "download",
         "import_playlists",
-        "import_likes"
+        "import_likes",
+        "import_subscriptions",
+        "auth"
       ],
       "allowedDomains": [],
       "allowLocalhost": true,
       "sessionOnly": false,
-      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.2.0.zip",
-      "sha256": "bff47bbeffcb7baee3f483a66febc6365ac92cc3fb5432dd5848c09286a0f549",
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.3.0.zip",
+      "sha256": "ad4bf14a2ae80923cf1db0bc97f3af16acb02fdcf12942cda097abdc8469d754",
       "homepage": "https://github.com/dbqp01/ciacco-plugin-catalog"
     }
   ]

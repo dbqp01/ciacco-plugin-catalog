@@ -1,15 +1,15 @@
 {
   "id": "ytm-bridge",
   "name": "YouTube Music Bridge",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "apiVersion": 1,
   "runtime": "http",
   "endpoint": "http://127.0.0.1:47910",
-  "description": "Fuente experimental de YouTube Music (catalogo, biblioteca, radio, letras y descargas) con audio nativo via HTTP Range en el motor de Ciacco. El sidecar externo usa rustypipe (GPL-3.0-or-later) y yt-dlp (Unlicense); no forma parte del nucleo MIT.",
+  "description": "Fuente comunitaria de YouTube Music (catalogo, biblioteca, suscripciones, radio, letras y descargas) con audio nativo via HTTP Range en el motor de Ciacco. El sidecar externo usa rustypipe como dependencia (GPL-3.0-or-later) y un respaldo multimedia separado; no forma parte del nucleo MIT.",
   "author": "dbqp01",
   "license": "GPL-3.0-or-later",
   "defaultEnabled": false,
-  "capabilities": ["home", "search", "stream", "download", "import_playlists", "import_likes"],
+  "capabilities": ["home", "health", "search", "lyrics", "stream", "download", "import_playlists", "import_likes", "import_subscriptions", "auth"],
   "allowedDomains": [],
   "allowLocalhost": true,
   "configSchema": [
@@ -22,7 +22,7 @@
     },
     {
       "key": "bearerToken",
-      "label": "Token Bearer (opcional: se lee automaticamente del bridge en este equipo; solo para conexiones remotas o YTM_BRIDGE_TOKEN)",
+      "label": "Token Bearer (opcional: se descubre automaticamente desde sidecar.json en este equipo; solo para conexiones remotas)",
       "type": "string",
       "required": false,
       "secret": true
