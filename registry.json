@@ -43,6 +43,138 @@
         "args": [],
         "startupTimeoutMs": 20000
       }
+    },
+    {
+      "id": "deezer",
+      "name": "Deezer (comunitario)",
+      "version": "0.1.0",
+      "runtime": "http",
+      "description": "Conector comunitario no oficial. Catálogo público; para reproducir y descargar exige tu cuenta Deezer. Cuenta gratuita: MP3 128; planes de pago con HQ para MP3 320 y lossless/Premium para FLAC según país. Login por navegador temporal; ARL manual solo como respaldo.",
+      "capabilities": [
+        "health",
+        "home",
+        "search",
+        "stream",
+        "download",
+        "lyrics",
+        "import_playlists",
+        "import_likes",
+        "import_subscriptions",
+        "auth"
+      ],
+      "allowedDomains": [
+        "api.deezer.com",
+        "www.deezer.com",
+        "media.deezer.com",
+        "cdn-images.deezer.com",
+        "*.dzcdn.net"
+      ],
+      "allowLocalhost": true,
+      "sessionOnly": false,
+      "lossless": true,
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/deezer-0.1.0.zip",
+      "sha256": "efd565c5df6fa4c7f72baa6847b118e29465ec3b9a0b0e4c847e3fca37f19b99",
+      "homepage": "https://github.com/dbqp01/ciacco-deezer",
+      "icon": "music",
+      "accentColor": "#A238FF",
+      "service": {
+        "artifacts": [
+          {
+            "url": "https://github.com/dbqp01/ciacco-deezer/releases/download/v0.1.0/ciacco-deezer.exe",
+            "sha256": "afbb8ae5b2b3fdaa4bac0b87b9b38295c992ada52d850ba87b5f47248a6eca58",
+            "file": "ciacco-deezer.exe"
+          }
+        ],
+        "executable": "ciacco-deezer.exe",
+        "args": [],
+        "startupTimeoutMs": 20000
+      }
+    },
+    {
+      "id": "tidal",
+      "name": "TIDAL (comunitario)",
+      "version": "0.1.0",
+      "runtime": "http",
+      "description": "Conector comunitario no oficial de TIDAL. Catálogo público sin cuenta; para reproducir o descargar exige una cuenta TIDAL con suscripción activa. FLAC requiere un plan con calidad lossless (HiFi/Plus o equivalente según país). OAuth device sin cookies manuales.",
+      "capabilities": [
+        "health",
+        "home",
+        "search",
+        "stream",
+        "download",
+        "lyrics",
+        "auth"
+      ],
+      "allowedDomains": [
+        "api.tidal.com",
+        "auth.tidal.com",
+        "resources.tidal.com",
+        "*.tidal.com",
+        "*.tidalcdn.com"
+      ],
+      "allowLocalhost": true,
+      "sessionOnly": false,
+      "lossless": true,
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/tidal-0.1.0.zip",
+      "sha256": "5d18d05cb09b5441a051c12f829008f3cfc7fda5cb5fa649a67505a9e5c6fa6e",
+      "homepage": "https://github.com/dbqp01/ciacco-tidal",
+      "icon": "music",
+      "accentColor": "#00FFFF",
+      "service": {
+        "artifacts": [
+          {
+            "url": "https://github.com/dbqp01/ciacco-tidal/releases/download/v0.1.0/ciacco-tidal.exe",
+            "sha256": "384deab24a319b2079c6d3acbf9874ce778062b2dedb860fed07915a39a4339c",
+            "file": "ciacco-tidal.exe"
+          }
+        ],
+        "executable": "ciacco-tidal.exe",
+        "args": [],
+        "startupTimeoutMs": 20000
+      }
+    },
+    {
+      "id": "qobuz",
+      "name": "Qobuz (comunitario)",
+      "version": "0.1.0",
+      "runtime": "http",
+      "description": "Conector comunitario no oficial de Qobuz. Para reproducir o descargar audio completo exige una cuenta Qobuz con suscripción activa (Studio/Sublime o equivalente según país); catálogo en invitado cuando las credenciales públicas lo permiten. Login por navegador temporal y rechazo de muestras de 30 s.",
+      "capabilities": [
+        "health",
+        "home",
+        "search",
+        "stream",
+        "download",
+        "auth"
+      ],
+      "allowedDomains": [
+        "www.qobuz.com",
+        "play.qobuz.com",
+        "flacdownloader.com",
+        "*.qobuz.com",
+        "*.qobuz.media",
+        "*.akamaized.net"
+      ],
+      "allowLocalhost": true,
+      "sessionOnly": false,
+      "lossless": true,
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/qobuz-0.1.0.zip",
+      "sha256": "b110c94af5724ba2b5a58ed027ccf589943937b2d818c137d649835c9a7ea883",
+      "homepage": "https://github.com/dbqp01/ciacco-qobuz",
+      "icon": "music",
+      "accentColor": "#1E90FF",
+      "service": {
+        "artifacts": [
+          {
+            "url": "https://github.com/dbqp01/ciacco-qobuz/releases/download/v0.1.0/ciacco-qobuz.exe",
+            "sha256": "da5fd8fc3541da8405cba645891ce0f8cd949abf64838f8ae3e08c5dd7959ef8",
+            "file": "ciacco-qobuz.exe"
+          }
+        ],
+        "executable": "ciacco-qobuz.exe",
+        "args": [],
+        "startupTimeoutMs": 20000
+      }
     }
   ]
 }
