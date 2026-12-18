@@ -260,7 +260,7 @@
     {
       "id": "apple-music",
       "name": "Apple Music (comunitario)",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "runtime": "http",
       "description": "Conector comunitario no oficial de Apple Music. El catalogo publico funciona sin cuenta. En modo invitado reproduce canciones completas mediante una coincidencia estricta en YouTube Music, etiquetada como audio alterno; nunca usa las previews de 30 s de iTunes como cancion completa. El audio nativo ALAC/FairPlay con AMDL requiere una cuenta Apple Music con suscripcion activa y todavia no forma parte de esta version.",
       "capabilities": [
@@ -274,6 +274,7 @@
       "allowedDomains": [
         "itunes.apple.com",
         "rss.applemarketingtools.com",
+        "rss.marketingtools.apple.com",
         "*.mzstatic.com"
       ],
       "allowLocalhost": true,
@@ -285,16 +286,16 @@
         "lossless": "No en modo invitado; ALAC/FairPlay requiere Apple Music con suscripcion activa y AMDL",
         "import": "No disponible todavia"
       },
-      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/apple-music-0.2.1.zip",
-      "sha256": "699b6a5858567b7a7fd7592d2da457dfaf8f53ae19ce891dd2c3c22aad90e2ee",
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/apple-music-0.2.2.zip",
+      "sha256": "96d9a85051cb0f568f760744282d65f9c28b507cbe22d2233a7eb957d7e88971",
       "homepage": "https://github.com/dbqp01/ciacco-apple-music",
       "icon": "music",
       "accentColor": "#FA2D48",
       "service": {
         "artifacts": [
           {
-            "url": "https://github.com/dbqp01/ciacco-apple-music/releases/download/v0.2.1/ciacco-apple-music.exe",
-            "sha256": "9cb2f66dfc8e83d0f61892de04e27986cccb59eb5608c06e32c88aa5630302d5",
+            "url": "https://github.com/dbqp01/ciacco-apple-music/releases/download/v0.2.2/ciacco-apple-music.exe",
+            "sha256": "b6fb2d744b65b34c4612166362c2d1812fe24fc9654acc99606eb3342d1deb7e",
             "file": "ciacco-apple-music.exe"
           },
           {
