@@ -203,7 +203,7 @@
     {
       "id": "spotify",
       "name": "Spotify (comunitario)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "runtime": "http",
       "description": "Conector comunitario no oficial. Importa Me gusta, playlists y artistas seguidos con OAuth PKCE desde una cuenta Spotify Free o Premium, sin cookies manuales. En modo Free reproduce canciones completas mediante una coincidencia estricta en YouTube Music, etiquetada como audio alterno y sin previews de 30 s. El audio nativo FLAC de Spotify Premium con librespot queda fuera de esta version.",
       "capabilities": [
@@ -229,16 +229,16 @@
         "lossless": "No en el modo Free; el audio nativo requiere Spotify Premium y librespot",
         "import": "Cuenta Spotify Free o Premium; OAuth PKCE sin cookies manuales"
       },
-      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/spotify-0.1.0.zip",
-      "sha256": "94cda65033b3fdd420cd427da343fdfa766eb3144008221ccebfcc2784b0bc64",
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/spotify-0.1.1.zip",
+      "sha256": "712a233139b7688c02446da9ca036ff068c5cb8c27fd0b75e095895caea7c823",
       "homepage": "https://github.com/dbqp01/ciacco-spotify",
       "icon": "music",
       "accentColor": "#1DB954",
       "service": {
         "artifacts": [
           {
-            "url": "https://github.com/dbqp01/ciacco-spotify/releases/download/v0.1.0/ciacco-spotify.exe",
-            "sha256": "9069d9b0b5083fbd37eb1761d2cf1be838f44938d50d53012c5bffc808bc5cef",
+            "url": "https://github.com/dbqp01/ciacco-spotify/releases/download/v0.1.1/ciacco-spotify.exe",
+            "sha256": "2e47e6f5bdfc6a5fb0796d0afce42d10919e362f23c91a9648656a0b34938e61",
             "file": "ciacco-spotify.exe"
           },
           {
@@ -260,15 +260,18 @@
     {
       "id": "apple-music",
       "name": "Apple Music (comunitario)",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "runtime": "http",
-      "description": "Conector comunitario no oficial de Apple Music. El catalogo publico funciona sin cuenta y el modo invitado reproduce canciones completas mediante una coincidencia estricta en YouTube Music, etiquetada como audio alterno; nunca usa las previews de 30 s de iTunes como cancion completa. Al conectar una cuenta Apple Music con suscripcion activa, AMDL como proceso externo AGPL descarga/descifra ALAC y lo entrega como FLAC nativo cacheado con Range/206. Login por navegador en la consola local de AMDL, con 2FA, sin copiar cookies.",
+      "description": "Conector comunitario no oficial de Apple Music. El catalogo publico funciona sin cuenta y el modo invitado reproduce canciones completas mediante una coincidencia estricta en YouTube Music, etiquetada como audio alterno; nunca usa las previews de 30 s de iTunes como cancion completa. Al conectar una cuenta Apple Music con suscripcion activa, AMDL como proceso externo AGPL descarga/descifra ALAC y lo entrega como FLAC nativo cacheado con Range/206, y permite importar Favoritos, playlists y artistas seguidos. Login por navegador en la consola local de AMDL, con 2FA, sin copiar cookies.",
       "capabilities": [
         "home",
         "health",
         "search",
         "stream",
         "download",
+        "import_playlists",
+        "import_likes",
+        "import_subscriptions",
         "auth"
       ],
       "allowedDomains": [
@@ -284,22 +287,22 @@
         "catalog": "Sin cuenta (catalogo publico de Apple Music)",
         "audio": "Sin cuenta en modo invitado por YouTube Music; con cuenta Apple Music activa usa AMDL como audio nativo",
         "lossless": "Cuenta Apple Music con suscripcion activa; AMDL entrega ALAC/FLAC nativo y lo cachea",
-        "import": "No disponible todavia"
+        "import": "Cuenta Apple Music con suscripcion activa; Favoritos, playlists y artistas seguidos mediante la biblioteca de AMDL"
       },
-      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/apple-music-0.3.0.zip",
-      "sha256": "3c75ec86aa36cf4e3e363da42c6590f01da2d54179383ea996890cf49a321e38",
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/apple-music-0.4.0.zip",
+      "sha256": "d8b29fdc29538574e637330c13eae79b40df6c9d83aee896cdd34a3bb04fa554",
       "homepage": "https://github.com/dbqp01/ciacco-apple-music",
       "icon": "music",
       "accentColor": "#FA2D48",
       "service": {
         "artifacts": [
           {
-            "url": "https://github.com/dbqp01/ciacco-apple-music/releases/download/v0.3.0/ciacco-apple-music.exe",
-            "sha256": "5d6da67674707d9a710259e73a000b87b89e4f2dc25a4f221ff9ac9af2fb8150",
+            "url": "https://github.com/dbqp01/ciacco-apple-music/releases/download/v0.4.0/ciacco-apple-music.exe",
+            "sha256": "6827e0638e6f813b2323e7cb929cac84591c0ffb8e82011a4fe2684eb3b01854",
             "file": "ciacco-apple-music.exe"
           },
           {
-            "url": "https://github.com/dbqp01/ciacco-apple-music/releases/download/v0.3.0/amdl.exe",
+            "url": "https://github.com/dbqp01/ciacco-apple-music/releases/download/v0.4.0/amdl.exe",
             "sha256": "da72692e129ddf7a66fc589cd6a48e4c30c0ef27303483027e0eae993d6ef14c",
             "file": "amdl.exe"
           },
