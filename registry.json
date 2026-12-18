@@ -175,6 +175,45 @@
         "args": [],
         "startupTimeoutMs": 20000
       }
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify (comunitario)",
+      "version": "0.0.1",
+      "runtime": "http",
+      "description": "Iteración comunitaria de Spotify. Importa Me gusta, playlists, álbumes y artistas seguidos con OAuth PKCE desde una cuenta Free o Premium, sin cookies manuales. El audio completo añadirá dos modos: Free mediante coincidencia etiquetada en YouTube o Premium nativo con librespot.",
+      "capabilities": [
+        "health",
+        "search",
+        "import_playlists",
+        "import_likes",
+        "import_subscriptions",
+        "auth"
+      ],
+      "allowedDomains": [
+        "api.spotify.com",
+        "accounts.spotify.com"
+      ],
+      "allowLocalhost": true,
+      "sessionOnly": false,
+      "lossless": false,
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/spotify-0.0.1.zip",
+      "sha256": "3dcbaff8cf0d3c1dc14f23b23e50c735fbb80342de5b8c0c4ed347d1e6940e8c",
+      "homepage": "https://github.com/dbqp01/ciacco-spotify",
+      "icon": "music",
+      "accentColor": "#1DB954",
+      "service": {
+        "artifacts": [
+          {
+            "url": "https://github.com/dbqp01/ciacco-spotify/releases/download/v0.0.1/ciacco-spotify.exe",
+            "sha256": "45348a3b8d965de587f8915acf82bd300f9babec6e756973f8c7c4e52d8904fc",
+            "file": "ciacco-spotify.exe"
+          }
+        ],
+        "executable": "ciacco-spotify.exe",
+        "args": [],
+        "startupTimeoutMs": 20000
+      }
     }
   ]
 }
