@@ -3,9 +3,9 @@
     {
       "id": "ytm-bridge",
       "name": "YouTube Music Bridge",
-      "version": "0.5.2",
+      "version": "0.5.3",
       "runtime": "http",
-      "description": "Fuente comunitaria de YouTube Music con servicio externo gestionado (descarga y arranque automaticos tras confirmar), audio nativo por proxy HTTP local Range/206 en el motor de Ciacco prefiriendo Opus 251 (48 kHz) con respaldo AAC 140, portadas proxificadas ?v=2 de alta resolucion y metadatos enriquecidos sin inventar datos ausentes. RustyPipe es dependencia Cargo mantenida; yt-dlp actua como respaldo perezoso por rango sin descarga previa. Incluye inicio, busqueda, letras, descargas, playlists, Me gusta, suscripciones, login OAuth device y sesion por cookies para importar biblioteca. Licencia GPL-3.0-or-later; no es un conector oficial de Google.",
+      "description": "Fuente comunitaria de YouTube Music con servicio externo gestionado (descarga y arranque automaticos tras confirmar), busqueda con presupuesto de enriquecimiento de 180 ms y relleno en segundo plano, audio completo por proxy HTTP local Range/206 en el motor de Ciacco prefiriendo Opus 251 (48 kHz) con respaldo AAC 140, portadas proxificadas ?v=2 de alta resolucion y metadatos enriquecidos sin inventar datos ausentes. RustyPipe es dependencia Cargo mantenida; yt-dlp actua como respaldo perezoso por rango sin descarga previa. Incluye inicio, busqueda, letras, descargas, playlists, Me gusta, suscripciones, login OAuth device y sesion por cookies para importar biblioteca. Licencia GPL-3.0-or-later; no es un conector oficial de Google.",
       "capabilities": [
         "home",
         "health",
@@ -21,20 +21,26 @@
       "allowedDomains": [],
       "allowLocalhost": true,
       "sessionOnly": false,
-      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.5.2.zip",
-      "sha256": "40cbb01821dfe1e1889388dbe29229b40b5f4af33279b84621df33add476d701",
+      "accountRequirements": {
+        "catalog": "Sin cuenta para catalogo; cuenta Google opcional para biblioteca",
+        "audio": "Sin cuenta; audio completo por proxy local Range/206",
+        "lossless": "No: Opus/AAC sin perdida",
+        "import": "Cuenta Google; OAuth device o cookies importadas por el flujo del puente"
+      },
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.5.3.zip",
+      "sha256": "83f186990044919066e4a36618436d7eaddddb2c19500eb616b3659e703dda0e",
       "homepage": "https://github.com/dbqp01/ciacco-ytm-bridge",
       "icon": "music",
       "accentColor": "#ff0033",
       "service": {
         "artifacts": [
           {
-            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.2/ciacco-ytm-bridge.exe",
-            "sha256": "3673b602e32182bfde2ca92c3b795848b6e37999a57ac8249b976bc03a737033",
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.3/ciacco-ytm-bridge.exe",
+            "sha256": "d3369d9f6234f49a2176ce034bf18d808352b8ead2960230c54e9403b6708fe4",
             "file": "ciacco-ytm-bridge.exe"
           },
           {
-            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.2/yt-dlp.exe",
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.3/yt-dlp.exe",
             "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
             "file": "yt-dlp.exe"
           }
@@ -72,6 +78,12 @@
       "allowLocalhost": true,
       "sessionOnly": false,
       "lossless": true,
+      "accountRequirements": {
+        "catalog": "Sin cuenta",
+        "audio": "Cuenta Deezer obligatoria; no hay audio completo en invitado",
+        "lossless": "Cuenta Deezer con plan lossless/Premium segun pais; Free entrega MP3 128",
+        "import": "Cuenta Deezer; login por navegador temporal"
+      },
       "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/deezer-0.1.0.zip",
       "sha256": "efd565c5df6fa4c7f72baa6847b118e29465ec3b9a0b0e4c847e3fca37f19b99",
       "homepage": "https://github.com/dbqp01/ciacco-deezer",
@@ -115,6 +127,12 @@
       "allowLocalhost": true,
       "sessionOnly": false,
       "lossless": true,
+      "accountRequirements": {
+        "catalog": "Sin cuenta",
+        "audio": "Cuenta TIDAL con suscripcion activa",
+        "lossless": "Plan HiFi/Plus o equivalente con calidad lossless",
+        "import": "No disponible en esta version"
+      },
       "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/tidal-0.1.0.zip",
       "sha256": "5d18d05cb09b5441a051c12f829008f3cfc7fda5cb5fa649a67505a9e5c6fa6e",
       "homepage": "https://github.com/dbqp01/ciacco-tidal",
@@ -158,6 +176,12 @@
       "allowLocalhost": true,
       "sessionOnly": false,
       "lossless": true,
+      "accountRequirements": {
+        "catalog": "Sin cuenta cuando las credenciales publicas responden; respaldo invitado",
+        "audio": "Cuenta Qobuz con suscripcion activa",
+        "lossless": "Plan Studio/Sublime o equivalente con FLAC",
+        "import": "No disponible en esta version"
+      },
       "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/qobuz-0.1.0.zip",
       "sha256": "b110c94af5724ba2b5a58ed027ccf589943937b2d818c137d649835c9a7ea883",
       "homepage": "https://github.com/dbqp01/ciacco-qobuz",
@@ -179,12 +203,14 @@
     {
       "id": "spotify",
       "name": "Spotify (comunitario)",
-      "version": "0.0.1",
+      "version": "0.1.0",
       "runtime": "http",
-      "description": "Iteración comunitaria de Spotify. Importa Me gusta, playlists, álbumes y artistas seguidos con OAuth PKCE desde una cuenta Free o Premium, sin cookies manuales. El audio completo añadirá dos modos: Free mediante coincidencia etiquetada en YouTube o Premium nativo con librespot.",
+      "description": "Conector comunitario no oficial. Importa Me gusta, playlists y artistas seguidos con OAuth PKCE desde una cuenta Spotify Free o Premium, sin cookies manuales. En modo Free reproduce canciones completas mediante una coincidencia estricta en YouTube Music, etiquetada como audio alterno y sin previews de 30 s. El audio nativo FLAC de Spotify Premium con librespot queda fuera de esta version.",
       "capabilities": [
         "health",
         "search",
+        "stream",
+        "download",
         "import_playlists",
         "import_likes",
         "import_subscriptions",
@@ -197,20 +223,91 @@
       "allowLocalhost": true,
       "sessionOnly": false,
       "lossless": false,
-      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/spotify-0.0.1.zip",
-      "sha256": "3dcbaff8cf0d3c1dc14f23b23e50c735fbb80342de5b8c0c4ed347d1e6940e8c",
+      "accountRequirements": {
+        "catalog": "Sin cuenta con Client ID + Client Secret, o cuenta Spotify Free/Premium conectada",
+        "audio": "Cuenta Spotify Free o Premium con Client ID de una app propia; el audio completo es una coincidencia en YouTube Music",
+        "lossless": "No en el modo Free; el audio nativo requiere Spotify Premium y librespot",
+        "import": "Cuenta Spotify Free o Premium; OAuth PKCE sin cookies manuales"
+      },
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/spotify-0.1.0.zip",
+      "sha256": "94cda65033b3fdd420cd427da343fdfa766eb3144008221ccebfcc2784b0bc64",
       "homepage": "https://github.com/dbqp01/ciacco-spotify",
       "icon": "music",
       "accentColor": "#1DB954",
       "service": {
         "artifacts": [
           {
-            "url": "https://github.com/dbqp01/ciacco-spotify/releases/download/v0.0.1/ciacco-spotify.exe",
-            "sha256": "45348a3b8d965de587f8915acf82bd300f9babec6e756973f8c7c4e52d8904fc",
+            "url": "https://github.com/dbqp01/ciacco-spotify/releases/download/v0.1.0/ciacco-spotify.exe",
+            "sha256": "9069d9b0b5083fbd37eb1761d2cf1be838f44938d50d53012c5bffc808bc5cef",
             "file": "ciacco-spotify.exe"
+          },
+          {
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.3/ciacco-ytm-bridge.exe",
+            "sha256": "d3369d9f6234f49a2176ce034bf18d808352b8ead2960230c54e9403b6708fe4",
+            "file": "ciacco-ytm-bridge.exe"
+          },
+          {
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.3/yt-dlp.exe",
+            "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+            "file": "yt-dlp.exe"
           }
         ],
         "executable": "ciacco-spotify.exe",
+        "args": [],
+        "startupTimeoutMs": 20000
+      }
+    },
+    {
+      "id": "apple-music",
+      "name": "Apple Music (comunitario)",
+      "version": "0.2.0",
+      "runtime": "http",
+      "description": "Conector comunitario no oficial de Apple Music. El catalogo publico funciona sin cuenta. En modo invitado reproduce canciones completas mediante una coincidencia estricta en YouTube Music, etiquetada como audio alterno; nunca usa las previews de 30 s de iTunes como cancion completa. El audio nativo ALAC/FairPlay con AMDL requiere una cuenta Apple Music con suscripcion activa y todavia no forma parte de esta version.",
+      "capabilities": [
+        "home",
+        "health",
+        "search",
+        "stream",
+        "download"
+      ],
+      "allowedDomains": [
+        "itunes.apple.com",
+        "rss.applemarketingtools.com",
+        "*.mzstatic.com"
+      ],
+      "allowLocalhost": true,
+      "sessionOnly": false,
+      "lossless": false,
+      "accountRequirements": {
+        "catalog": "Sin cuenta (catalogo publico de Apple Music)",
+        "audio": "Sin cuenta en modo invitado; reproduce una coincidencia completa en YouTube Music, no audio nativo de Apple",
+        "lossless": "No en modo invitado; ALAC/FairPlay requiere Apple Music con suscripcion activa y AMDL",
+        "import": "No disponible todavia"
+      },
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/apple-music-0.2.0.zip",
+      "sha256": "19ad33b86137452e1debb5d91960d134bed54d1e6fdea5d7b281fabd2fd2e9df",
+      "homepage": "https://github.com/dbqp01/ciacco-apple-music",
+      "icon": "music",
+      "accentColor": "#FA2D48",
+      "service": {
+        "artifacts": [
+          {
+            "url": "https://github.com/dbqp01/ciacco-apple-music/releases/download/v0.2.0/ciacco-apple-music.exe",
+            "sha256": "8cefc667d4b2680a1edef7ded365bef3e9db68565d9ed92ab44313382d146a7c",
+            "file": "ciacco-apple-music.exe"
+          },
+          {
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.3/ciacco-ytm-bridge.exe",
+            "sha256": "d3369d9f6234f49a2176ce034bf18d808352b8ead2960230c54e9403b6708fe4",
+            "file": "ciacco-ytm-bridge.exe"
+          },
+          {
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.3/yt-dlp.exe",
+            "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+            "file": "yt-dlp.exe"
+          }
+        ],
+        "executable": "ciacco-apple-music.exe",
         "args": [],
         "startupTimeoutMs": 20000
       }
