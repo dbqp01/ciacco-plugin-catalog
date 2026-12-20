@@ -327,7 +327,7 @@
     {
       "id": "ytm-bridge",
       "name": "YouTube Music Bridge",
-      "version": "0.5.5",
+      "version": "0.5.6",
       "runtime": "http",
       "description": "Catálogo comunitario de YouTube Music con canciones paginadas por ID de artista, reproducción, letras y descargas. Servicio local gestionado; la vinculación de cuenta es opcional y se usa para importar la biblioteca.",
       "capabilities": [
@@ -352,20 +352,20 @@
         "lossless": "No: Opus/AAC sin perdida",
         "import": "Cuenta Google; OAuth device o cookies importadas por el flujo del puente"
       },
-      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.5.5.zip",
-      "sha256": "0780f09c8979ed6ad46efdb953677a220a259f22cebdd0b4e5e5fc8db8f8f732",
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.5.6.zip",
+      "sha256": "b77b6015c189fe31da7bf6f7eac98d91f91a69aeb55f80b1eb09095f847a207d",
       "homepage": "https://github.com/dbqp01/ciacco-ytm-bridge",
       "icon": "music",
       "accentColor": "#ff0033",
       "service": {
         "artifacts": [
           {
-            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.5/ciacco-ytm-bridge.exe",
-            "sha256": "0c35fdec8e111fb7c7dff8de2c5c77f531a88ba2575e2ac39d8ddd62312841cd",
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.6/ciacco-ytm-bridge.exe",
+            "sha256": "05ab048016f7220c5ab6e4bb3b95fdde20cbf8b60140057d740cf32c96cd5bbc",
             "file": "ciacco-ytm-bridge.exe"
           },
           {
-            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.5/yt-dlp.exe",
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.6/yt-dlp.exe",
             "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
             "file": "yt-dlp.exe"
           }
