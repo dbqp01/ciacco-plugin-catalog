@@ -322,5 +322,58 @@
         "startupTimeoutMs": 20000
       }
     }
+  ],
+  "pluginsV2": [
+    {
+      "id": "ytm-bridge",
+      "name": "YouTube Music Bridge",
+      "version": "0.5.5",
+      "runtime": "http",
+      "description": "Catálogo comunitario de YouTube Music con canciones paginadas por ID de artista, reproducción, letras y descargas. Servicio local gestionado; la vinculación de cuenta es opcional y se usa para importar la biblioteca.",
+      "capabilities": [
+        "home",
+        "health",
+        "search",
+        "artist_tracks",
+        "lyrics",
+        "stream",
+        "download",
+        "import_playlists",
+        "import_likes",
+        "import_subscriptions",
+        "auth"
+      ],
+      "allowedDomains": [],
+      "allowLocalhost": true,
+      "sessionOnly": false,
+      "accountRequirements": {
+        "catalog": "Sin cuenta para catalogo; cuenta Google opcional para biblioteca",
+        "audio": "Sin cuenta; audio completo por proxy local Range/206",
+        "lossless": "No: Opus/AAC sin perdida",
+        "import": "Cuenta Google; OAuth device o cookies importadas por el flujo del puente"
+      },
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.5.5.zip",
+      "sha256": "0780f09c8979ed6ad46efdb953677a220a259f22cebdd0b4e5e5fc8db8f8f732",
+      "homepage": "https://github.com/dbqp01/ciacco-ytm-bridge",
+      "icon": "music",
+      "accentColor": "#ff0033",
+      "service": {
+        "artifacts": [
+          {
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.5/ciacco-ytm-bridge.exe",
+            "sha256": "0c35fdec8e111fb7c7dff8de2c5c77f531a88ba2575e2ac39d8ddd62312841cd",
+            "file": "ciacco-ytm-bridge.exe"
+          },
+          {
+            "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.5/yt-dlp.exe",
+            "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+            "file": "yt-dlp.exe"
+          }
+        ],
+        "executable": "ciacco-ytm-bridge.exe",
+        "args": [],
+        "startupTimeoutMs": 20000
+      }
+    }
   ]
 }
