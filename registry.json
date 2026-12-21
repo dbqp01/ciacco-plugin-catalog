@@ -1,8 +1,8 @@
 {
   "plugins": [
     {
-      "id": "ytm-bridge",
-      "name": "YouTube Music Bridge",
+      "id": "yt-music",
+      "name": "YT Music",
       "version": "0.5.4",
       "runtime": "http",
       "description": "Fuente comunitaria de YouTube Music (catalogo, home nativo, biblioteca, suscripciones, radio, letras y descargas) con audio nativo via proxy HTTP local Range/206 en el motor de Ciacco, prefiriendo Opus 251 (48 kHz) con respaldo AAC 140, portadas proxificadas ?v=2 y metadatos enriquecidos sin inventar datos ausentes. El home usa FEmusic_home y marca los estantes de biblioteca guardada con library=true para no mezclar descubrimiento. Resuelve loudnessDb y durationMs por pista: Ciacco aplica la normalizacion solo al reproducir y conserva los bytes originales al descargar. El visitante de music.youtube.com evita 403 por rango; yt-dlp queda como respaldo unico tras el primer fallo primario. RustyPipe es dependencia Cargo mantenida. Incluye inicio de sesion OAuth device y distincion de cookies para importar biblioteca. Servicio externo gestionado: Ciacco verifica su SHA-256, lo instala aparte del nucleo MIT y supervisa el proceso local. Licencia GPL-3.0-or-later; no usa el conector oficial de Google.",
@@ -24,7 +24,7 @@
       "accountRequirements": {
         "catalog": "Sin cuenta para catalogo; cuenta Google opcional para biblioteca",
         "audio": "Sin cuenta; audio completo por proxy local Range/206",
-        "lossless": "No: Opus/AAC sin perdida",
+        "lossless": "No: Opus/AAC con pérdida",
         "import": "Cuenta Google; OAuth device o cookies importadas por el flujo del puente"
       },
       "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.5.4.zip",
@@ -325,8 +325,8 @@
   ],
   "pluginsV2": [
     {
-      "id": "ytm-bridge",
-      "name": "YouTube Music Bridge",
+      "id": "yt-music",
+      "name": "YT Music",
       "version": "0.5.6",
       "runtime": "http",
       "description": "Catálogo comunitario de YouTube Music con canciones paginadas por ID de artista, reproducción, letras y descargas. Servicio local gestionado; la vinculación de cuenta es opcional y se usa para importar la biblioteca.",
@@ -349,11 +349,11 @@
       "accountRequirements": {
         "catalog": "Sin cuenta para catalogo; cuenta Google opcional para biblioteca",
         "audio": "Sin cuenta; audio completo por proxy local Range/206",
-        "lossless": "No: Opus/AAC sin perdida",
+        "lossless": "No: Opus/AAC con pérdida",
         "import": "Cuenta Google; OAuth device o cookies importadas por el flujo del puente"
       },
-      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/ytm-bridge-0.5.6.zip",
-      "sha256": "b77b6015c189fe31da7bf6f7eac98d91f91a69aeb55f80b1eb09095f847a207d",
+      "downloadUrl": "https://raw.githubusercontent.com/dbqp01/ciacco-plugin-catalog/main/packages/yt-music-0.5.6.zip",
+      "sha256": "52dcb5f188f8eeb6b28c384bc9ca91fa82ca96b31faa2c34845b591333b891c",
       "homepage": "https://github.com/dbqp01/ciacco-ytm-bridge",
       "icon": "music",
       "accentColor": "#ff0033",
