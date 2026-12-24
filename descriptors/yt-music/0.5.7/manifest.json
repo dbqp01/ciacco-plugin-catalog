@@ -1,0 +1,50 @@
+{
+  "id": "yt-music",
+  "name": "Streaming — YouTube Music",
+  "version": "0.5.7",
+  "apiVersion": 1,
+  "runtime": "http",
+  "endpoint": "http://127.0.0.1:47910",
+  "description": "Fuente comunitaria de YouTube Music (catalogo, home nativo, biblioteca, suscripciones, radio, letras y descargas) con audio nativo via proxy HTTP local Range/206 en el motor de Ciacco, prefiriendo Opus 251 (48 kHz) con respaldo AAC 140, portadas proxificadas ?v=2 y metadatos enriquecidos sin inventar datos ausentes. El home usa FEmusic_home y marca los estantes de biblioteca guardada con library=true para no mezclar descubrimiento. Resuelve loudnessDb y durationMs por pista: Ciacco aplica la normalizacion solo al reproducir y conserva los bytes originales al descargar. El visitante de music.youtube.com evita 403 por rango; yt-dlp queda como respaldo unico tras el primer fallo primario. RustyPipe es dependencia Cargo mantenida. Incluye inicio de sesion OAuth device y distincion de cookies para importar biblioteca. Servicio externo gestionado: Ciacco verifica su SHA-256, lo instala aparte del nucleo MIT y supervisa el proceso local. Licencia GPL-3.0-or-later; no usa el conector oficial de Google.",
+  "author": "dbqp01",
+  "license": "GPL-3.0-or-later",
+  "icon": "music",
+  "accentColor": "#ff0033",
+  "defaultEnabled": false,
+  "capabilities": ["home", "health", "search", "artist_tracks", "lyrics", "stream", "download", "import_playlists", "import_likes", "import_subscriptions", "auth"],
+  "allowedDomains": [],
+  "allowLocalhost": true,
+  "service": {
+    "artifacts": [
+      {
+        "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.7/ciacco-ytm-bridge.exe",
+        "sha256": "345895c79d1de499900e71d2a4a1e6594a96c2e0b69ea84f05a59223eb15299b",
+        "file": "ciacco-ytm-bridge.exe"
+      },
+      {
+        "url": "https://github.com/dbqp01/ciacco-ytm-bridge/releases/download/v0.5.7/yt-dlp.exe",
+        "sha256": "4ecf269cf8d492df9a1e5c8b52658a2b531bb18cb7739045229707fa3d8c76b6",
+        "file": "yt-dlp.exe"
+      }
+    ],
+    "executable": "ciacco-ytm-bridge.exe",
+    "args": [],
+    "startupTimeoutMs": 20000
+  },
+  "configSchema": [
+    {
+      "key": "baseUrl",
+      "label": "URL del servicio (opcional; por defecto http://127.0.0.1:47910)",
+      "type": "url",
+      "required": false,
+      "secret": false
+    },
+    {
+      "key": "bearerToken",
+      "label": "Token Bearer (opcional: se descubre automaticamente desde sidecar.json en este equipo; solo para conexiones remotas)",
+      "type": "string",
+      "required": false,
+      "secret": true
+    }
+  ]
+}
